@@ -22,6 +22,13 @@ pizzas bring in the most revenue and which customers order most often.
 
 ![Best/Worst Sellers page showing pizza rankings by revenue, units sold, and order count](./best-worst-sellers.png)
 
+## SQL analysis
+
+I used SQL to analyse the pizza sales data alongside the Power BI report.
+The queries cover order trends and product performance.
+
+[View the pizza sales SQL script](./pizza-sales-analysis.sql)
+
 ## Key findings
 
 - Customers placed **21,350 orders** and bought **49,574 pizzas**, averaging
